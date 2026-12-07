@@ -9,3 +9,9 @@ def searchAdvanceAutoParts(query : str):
 def getProductDetails(productId : str):
     print(f"Calling getProductDetails tool {productId}")
     return serpService.getProductDetails(productId=productId)
+
+def getTools():
+    tools = []
+    tools.append(searchAdvanceAutoParts)
+    tools.append(getProductDetails)
+    return tools 
