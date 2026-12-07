@@ -29,7 +29,8 @@ class SerpService:
                 for organicResult in organicResults:
                     obj = {}
                     for key in keys:
-                        obj[key] = organicResult[key]
+                        if key in organicResult:
+                            obj[key] = organicResult[key]
                     results.append(obj)
                     self.productMap[organicResult[prodKey]] = obj 
             return results 
